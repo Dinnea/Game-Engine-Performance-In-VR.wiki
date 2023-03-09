@@ -1,0 +1,3 @@
+# VR Performance in Unity vs Unreal
+## Introduction
+VR is a relatively new field of game development, but has generated quite a lot of excitement, with many companies and solo developers delving into it. VR is quite unique, in the sense that it offers a potential to allow the user to fully immerse themselves in the application. Despite this potential, the VR market is facing some challenges. VR headsets are known to cause discomfort and motion sickness - dizziness, nausea, headaches etc. One way of 
