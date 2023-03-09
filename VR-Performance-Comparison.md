@@ -5,18 +5,23 @@ VR is a relatively new field of game development, but has generated quite a lot 
 For those reasons I intend to investigate whether Unreal or Unity game engines offers better performance optimization, with testing being done using applications built directly to the Quest 2. This research will only take into account the amount of identical objects present in the scene, and the topic can be further investigated by comparing VFX, animations et cetera, to determine preferable engine for the type of application created.
 
 Unity VR integration is based on this tutorial <will add link>.
-Unreal VR integration is TO DO.
+
+Unreal VR integration is TO DO
 
 ## **Ecaluation proposal:** 
 **Create identical scenes in both Unity VR and Unreal VR and compare how well the applications perform, when rendering high amounts of identical models.**
 
+## Testing procedure
+
 **Independent variables:** 
 * count of objects in the scene 
 * engine used.
+
 **Dependent variables:**
 * fps
 * MAYBE cpu usage
 * MAYBE gpu usage
+
 **Controlled variables:**
 * triangle count on mesh
 * object layout in scene
