@@ -9,3 +9,15 @@ Unreal VR integration is TO DO.
 
 ## **Ecaluation proposal:** 
 **Create identical scenes in both Unity VR and Unreal VR and compare how well the applications perform, when rendering high amounts of identical models.**
+
+**Independent variables:** 
+* count of objects in the scene 
+* engine used.
+**Dependent variables:**
+* fps
+* MAYBE cpu usage
+* MAYBE gpu usage
+**Controlled variables:**
+* triangle count on mesh
+* object layout in scene
+* programs running in the background
