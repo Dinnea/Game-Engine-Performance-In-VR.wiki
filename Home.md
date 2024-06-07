@@ -8,7 +8,7 @@ Unity VR integration is based on this tutorial <will add link>.
 
 Unreal VR integration is TO DO
 
-## **Ecaluation proposal:** 
+## **Evaluation proposal:** 
 **Create identical scenes in both Unity VR and Unreal VR and compare how well the applications perform, when rendering high amounts of identical models.**
 
 ## Testing procedure
