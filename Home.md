@@ -4,9 +4,6 @@ VR is a relatively new field of game development, but has generated quite a lot 
 
 For those reasons I intend to investigate whether Unreal or Unity game engines offers better performance optimization, with testing being done using applications built directly to the Quest 2. This research will only take into account the amount of identical objects present in the scene, and the topic can be further investigated by comparing VFX, animations et cetera, to determine preferable engine for the type of application created.
 
-Unity VR integration is based on this tutorial <will add link>.
-
-Unreal VR integration is TO DO
 
 ## **Evaluation proposal:** 
 **Create identical scenes in both Unity VR and Unreal VR and compare how well the applications perform, when rendering high amounts of identical models.**
@@ -26,3 +23,14 @@ Unreal VR integration is TO DO
 * triangle count on mesh
 * object layout in scene
 * programs running in the background
+
+## Tutorials used:
+1. Unity VR integration is based on [this tutorial](https://www.youtube.com/watch?v=HhtTtvBF5bI) by Valem Tutorials/
+2. Unreal VR integration is based on [this setup guide] (https://dev.epicgames.com/community/learning/tutorials/3Vx6/unreal-engine-5-3-2-for-meta-quest-vr)
+3. Grid system in Unity was created with help of Code Monkey's [tutorial] (https://www.youtube.com/watch?v=waEsGu--9P8&list=PLzDRvYVwl53uhO8yhqxcyjDImRjO9W722)
+4. Optimisation tutorials: [Unity](https://www.youtube.com/watch?v=swQFRKlgL24), [Unreal] (https://www.youtube.com/watch?v=w3bgTzZuT48&t=40s) 
+
+References:
+* “Steam Hardware & Software Survey: February 2024.” Steam, 2024, store.steampowered.com/hwsurvey/Steam-Hardware-Software-Survey-Welcome-to-Steam. 
+* “VR Headsets: Global XR (AR & VR) Headsets Market Share.” Counterpoint, www.counterpointresearch.com/insights/global-xr-ar-vr-headsets-market-share/. Accessed 13 Mar. 2024. 
+* Zhang, Chen. “Investigation on motion sickness in virtual reality environment from the perspective of User Experience.” 2020 IEEE 3rd International Conference on Information Systems and Computer Aided Education (ICISCAE), 27 Sept. 2020, https://doi.org/10.1109/iciscae51034.2020.9236907.
