@@ -11,5 +11,5 @@ For these reasons, I intend to investigate at what point each engine starts to u
 
 (This prediction was originally suggested to me by Daniel Valente de Macedo)
 
-[Test Procedure](https://github.com/Dinnea/Game-Engine-Performance-In-VR/wiki/1.-Test-Procedure)
-[Results](https://github.com/Dinnea/Game-Engine-Performance-In-VR/wiki/2.-Results)
+For more about the tests, please head to [the test procedure wiki page](https://github.com/Dinnea/Game-Engine-Performance-In-VR/wiki/1.-Test-Procedure)
+To see the results, please click [here](https://github.com/Dinnea/Game-Engine-Performance-In-VR/wiki/2.-Results)
