@@ -1,4 +1,3 @@
-# VR Performance in Unity vs Unreal
 ## Introduction
 One of the goals of VR is to allow the user to fully immerse themselves in the application used. However, using a VR headset is known to cause discomfort and motion sickness – dizziness, nausea, headaches etc.  60+ fps is preferable in any game, traditional games with frame rates as low as 30 fps are still considered playable, while according to researched conducted by Chen Zhang, it seems that low framerates drastically increase the likelihood of experiencing discomfort in VR. Any frame rate below 60 fps is much less comfortable, with frame rates below 50 fps being especially bad. 
 Meta still as the highest VR market share, even if it decreased in 2023, and according to Steam as of February 2024 40% of users use Meta Quest 2, which can be used as a standalone headset. 
