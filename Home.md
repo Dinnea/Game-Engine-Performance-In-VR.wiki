@@ -13,8 +13,9 @@ _While Unity will do better at lower object counts, Unreal will do better at hig
 (This prediction was originally suggested to me by Daniel Valente de Macedo)
 
 ## **Read more**
-For more about the tests, please head to [the test procedure wiki page](https://github.com/Dinnea/Game-Engine-Performance-In-VR/wiki/1.-Test-Procedure)
-To see the results, please click [here](https://github.com/Dinnea/Game-Engine-Performance-In-VR/wiki/2.-Results)
+For more about the tests, please head to [the test procedure wiki page](https://github.com/Dinnea/Game-Engine-Performance-In-VR/wiki/1.-Test-Procedure).
+
+To see the results, please click [here](https://github.com/Dinnea/Game-Engine-Performance-In-VR/wiki/2.-Results).
 
 ## **References**
 * “Steam Hardware & Software Survey: February 2024.” Steam, 2024, store.steampowered.com/hwsurvey/Steam-Hardware-Software-Survey-Welcome-to-Steam. 
