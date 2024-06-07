@@ -6,6 +6,9 @@ For these reasons, I intend to investigate at what point each engine starts to u
 
 ## **Evaluation proposal:** 
 **Create identical scenes in both Unity VR and Unreal VR and compare how well the applications perform, when rendering high amounts of identical models.**
+**Hypothesis:** _While Unity will do better at lower object counts, Unreal will do better at higher object count. Unreal has a higher operation cost while the scene is empty, but may be better optimised for a large object count compared to Unity._ 
+
+(This prediction was originally suggested to me by Daniel Valente de Macedo)
 
 ## Testing procedure
 
@@ -15,13 +18,25 @@ For these reasons, I intend to investigate at what point each engine starts to u
 
 **Dependent variables:**
 * fps
-* MAYBE cpu usage
-* MAYBE gpu usage
 
 **Controlled variables:**
 * triangle count on mesh
 * object layout in scene
 * programs running in the background
+
+**Notes**
+*Unreal uses blueprints mostly, with a C++ data exporter class.
+*Both versions of the program are using Vulkan.
+*I have optimised both engines for VR, as I would do for a different project - they may not be fully equally optimised.
+
+**Procedure**
+1. Spawn a N * Z number of objects in a 2D grid, facing the user.
+2. Measure fps for 5 seconds & register the result
+3. Remove the objects
+4. Spawn the next batch of objects and measure fps again, then clear the scene. 
+5. The batches first increment by 100 objects, then after reaching 500, they increase by 500 objects. The first batch is a control batch - it contains 0 objects.
+6. Once all tests have been run - export the results to a .csv file
+7. Exit the program.
 
 ## Tutorials used:
 1. Unity VR integration is based on [this tutorial](https://www.youtube.com/watch?v=HhtTtvBF5bI) by Valem Tutorials/
